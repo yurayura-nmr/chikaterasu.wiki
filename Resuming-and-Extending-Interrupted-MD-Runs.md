@@ -79,6 +79,8 @@ Key points:
 * `-deffnm md` continues writing to existing output files
 * `-nb gpu` enables GPU acceleration (adjust if needed)
 
+> **On supercomputers (CPU-only, MPI):** replace the `gmx mdrun` line above with `mpirun gmx_mpi -s md_continued.tpr -deffnm md -cpi md.cpt`, wrapped inside your job scheduler script.
+
 ---
 
 ## Handling checkpoint conflicts
