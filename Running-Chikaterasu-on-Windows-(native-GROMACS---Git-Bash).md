@@ -39,7 +39,7 @@ Notes:
   which is very slow for MD.
 - Set `CMAKE_CUDA_ARCHITECTURES` to your GPU (86 = RTX 30xx, 89 = RTX 40xx).
 
-### Known issue: `genion.cpp` fails with new MSVC (19.5x)
+### Known issue in 2026.3-dev: `genion.cpp` fails with new MSVC (19.5x)
 
 Error: `C3615 constexpr function ... _Calc_bits cannot result in a constant expression`.
 
@@ -53,6 +53,7 @@ static constexpr result_type min() { return std::numeric_limits<result_type>::mi
 ```
 
 Check first whether your GROMACS version already contains this fix.
+It is fixed in a recent 2027 version.
 
 ## 3. PATH setup
 
